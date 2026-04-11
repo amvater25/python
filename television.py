@@ -1,5 +1,5 @@
 class Television:
-     """
+    """
      A class that models a basic television.
 
      Attributes:
@@ -10,12 +10,12 @@ class Television:
 
      Methods allow the user to power the TV on/off, change channels,
      adjust volume, and mute/unmute the sound.
-     """
+    """
 
-     MIN_VOLUME = 0 
-     MAX_VOLUME = 2
-     MIN_CHANNEL = 0
-     MAX_CHANNEL = 3
+    MIN_VOLUME = 0 
+    MAX_VOLUME = 2
+    MIN_CHANNEL = 0
+    MAX_CHANNEL = 3
 
     def __init__(self, status: bool = False, muted: bool = False, volume: int = 0, channel:int = 0) -> None:
         """
@@ -46,6 +46,13 @@ class Television:
         """
         if self.__status == True:
             self.__muted = not self.__muted
+
+    def get_mute(self) -> bool:
+        """
+        Returns the mute status of the tv. 
+        """
+        return self.__muted
+
 
     def channel_up(self) -> None:
         """
